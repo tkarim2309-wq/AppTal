@@ -1,0 +1,14 @@
+{
+  "appId": "ro.apptal.ai",
+  "appName": "AppTal AI",
+  "webDir": "www",
+  "backgroundColor": "#0e0e11",
+  "android": {
+    "backgroundColor": "#0e0e11",
+    "adjustMarginsForEdgeToEdge": "auto"
+  },
+  "plugins": {
+    "CapacitorHttp": { "enabled": true },
+    "LocalNotifications": { "iconColor": "#7c5cff" }
+  }
+}
